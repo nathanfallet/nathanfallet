@@ -43,6 +43,9 @@ object Profile {
  */
 val portfolio = portfolio {
 
+    val rn2kmpArticleUrl = "https://dev.to/nathanfallet/" +
+        "what-a-backend-proxy-taught-us-about-migrating-from-react-native-to-kotlin-multiplatform-3aid"
+
     // MARK: - Products
 
     product("controlresell") {
@@ -85,6 +88,23 @@ val portfolio = portfolio {
     }
 
     // MARK: - Libraries
+
+    library("rn2kmp") {
+        name = "RN2KMP"
+        tagline = "Migrate a React Native app to Kotlin Multiplatform, one screen at a time."
+        repo = "rn2kmp/compiler"
+        targets("Android", "iOS", "Compose", "React Native")
+        website("https://rn2kmp.dev/", "Documentation and demo")
+        github("rn2kmp/gradle-plugin", "Gradle plugin")
+        article(rn2kmpArticleUrl, "Read the migration story")
+        description = """
+            <p>RN2KMP generates the bindings for calling Kotlin functions and rendering Compose
+            Multiplatform components inside a React Native app. The existing React Native host
+            can keep its navigation while individual screens move to Kotlin.</p>
+            <p>The Gradle plugin reads annotated Kotlin through the compiler and generates a
+            React Native package with a typed TypeScript API and bindings for Android and iOS.</p>
+        """.trimIndent()
+    }
 
     library("kdriver") {
         maven("dev.kdriver", "core")
@@ -727,6 +747,15 @@ val portfolio = portfolio {
     // were silent, from the transcripts.
 
     // MARK: - Writing
+
+    writing(
+        id = "rn2kmp-backend-proxy",
+        title = "What a backend proxy taught us about migrating from React Native to Kotlin Multiplatform",
+        url = rn2kmpArticleUrl,
+        publisher = "dev.to",
+        publishedAt = "2026-11-30",
+        about = listOf("rn2kmp", "controlresell"),
+    )
 
     writing(
         id = "kotlin-multiplatform-libraries",
