@@ -45,6 +45,8 @@ val portfolio = portfolio {
 
     val rn2kmpArticleUrl = "https://dev.to/nathanfallet/" +
         "what-a-backend-proxy-taught-us-about-migrating-from-react-native-to-kotlin-multiplatform-3aid"
+    val rn2kmpNavigationArticleUrl = "https://dev.to/nathanfallet/" +
+        "who-owns-navigation-during-a-react-native-to-kotlin-multiplatform-migration-3ol2"
 
     // MARK: - Products
 
@@ -97,6 +99,7 @@ val portfolio = portfolio {
         website("https://rn2kmp.dev/", "Documentation and demo")
         github("rn2kmp/gradle-plugin", "Gradle plugin")
         article(rn2kmpArticleUrl, "Read the migration story")
+        article(rn2kmpNavigationArticleUrl, "Read about navigation during migration")
         description = """
             <p>RN2KMP generates the bindings for calling Kotlin functions and rendering Compose
             Multiplatform components inside a React Native app. The existing React Native host
@@ -749,6 +752,15 @@ val portfolio = portfolio {
     // MARK: - Writing
 
     writing(
+        id = "rn2kmp-navigation",
+        title = "Who owns navigation during a React Native to Kotlin Multiplatform migration?",
+        url = rn2kmpNavigationArticleUrl,
+        publisher = "dev.to",
+        publishedAt = "2026-12-01",
+        about = listOf("rn2kmp"),
+    )
+
+    writing(
         id = "rn2kmp-backend-proxy",
         title = "What a backend proxy taught us about migrating from React Native to Kotlin Multiplatform",
         url = rn2kmpArticleUrl,
@@ -814,6 +826,17 @@ val portfolio = portfolio {
         image = "https://www.creative-tim.com/blog/content/images/wordpress/2019/04/" +
                 "Screen-Shot-2019-04-12-at-19.45.31.png",
     )
+
+    video("rn2kmp-pokedex-demo") {
+        youtubeId = "di79_nWIldA"
+        title = "Migrating One React Native Screen to Compose Multiplatform | RN2KMP Demo"
+        publishedAt = "2026-12-01"
+        about("rn2kmp")
+        description = """
+            <p>In the Pokédex, I switch the detail screen from React Native to Compose Multiplatform
+            and back while Expo Router keeps the same route and back stack.</p>
+        """.trimIndent()
+    }
 
     video("controlresell-podcast") {
         youtubeId = "9v5xs-kHddk"
