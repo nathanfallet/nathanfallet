@@ -47,6 +47,8 @@ val portfolio = portfolio {
         "what-a-backend-proxy-taught-us-about-migrating-from-react-native-to-kotlin-multiplatform-3aid"
     val rn2kmpNavigationArticleUrl = "https://dev.to/nathanfallet/" +
         "who-owns-navigation-during-a-react-native-to-kotlin-multiplatform-migration-3ol2"
+    val rn2kmpFrameworksArticleUrl = "https://dev.to/nathanfallet/" +
+        "why-might-new-mobile-frameworks-solve-only-half-of-react-natives-problems-2eg9"
 
     // MARK: - Products
 
@@ -100,6 +102,7 @@ val portfolio = portfolio {
         github("rn2kmp/gradle-plugin", "Gradle plugin")
         article(rn2kmpArticleUrl, "Read the migration story")
         article(rn2kmpNavigationArticleUrl, "Read about navigation during migration")
+        article(rn2kmpFrameworksArticleUrl, "Read about alternatives to React Native")
         description = """
             <p>RN2KMP generates the bindings for calling Kotlin functions and rendering Compose
             Multiplatform components inside a React Native app. The existing React Native host
@@ -750,6 +753,15 @@ val portfolio = portfolio {
     // were silent, from the transcripts.
 
     // MARK: - Writing
+
+    writing(
+        id = "rn2kmp-new-mobile-frameworks",
+        title = "Why might new mobile frameworks solve only half of React Native’s problems?",
+        url = rn2kmpFrameworksArticleUrl,
+        publisher = "dev.to",
+        publishedAt = "2026-12-02",
+        about = listOf("rn2kmp"),
+    )
 
     writing(
         id = "rn2kmp-navigation",
