@@ -72,22 +72,25 @@ val portfolio = portfolio {
         """.trimIndent()
     }
 
-    product("nutrimaxing") {
-        name = "NutriMaxing"
-        tagline = "Never wonder what to eat again: a full daily plan — meals, portions, shopping list — generated for you."
-        by = "Guimauve Digital"
+    product("velouta") {
+        name = "Velouta"
+        tagline = "Dinner decided for you: a week of balanced dinners, recipes and one grouped shopping list. No more \"what do we eat tonight?\""
+        by = "Guimauve Software"
+        aliases("nutrimaxing")
+        website("https://velouta.app/")
         appStore("6779967120")
+        // The Play package id keeps the app's former name.
         playStore("me.nathanfallet.nutrimaxing")
         poweredBy("amplitude-kmp", "experiment-kmp")
         description = """
-            <p>Answer a few questions once, and NutriMaxing decides the rest: the meals of the day,
-            portions scaled to your goal, a walk, a workout, and the shopping list that goes with
-            the week. Built for people who will not log anything, so it is not another calorie
-            counter.</p>
-            <p>A Kotlin Multiplatform and Compose Multiplatform app for iOS and Android, running
-            entirely on device: the weekly plan is derived from the profile rather than stored, so
-            there is no backend and nothing to sync. Steps, sleep and weight come from HealthKit
-            and Health Connect, and the app ships in a dozen languages.</p>
+            <p>Velouta plans your week of dinners. Answer a few questions
+            once, and it decides the rest: balanced menus, recipes, portions adapted to you, and
+            the grouped shopping list that goes with the week. Built for people who would rather
+            not decide, so it is not another calorie counter. It was first released as
+            NutriMaxing.</p>
+            <p>A Kotlin Multiplatform and Compose Multiplatform app for iOS and Android. Steps,
+            sleep and weight come from HealthKit and Health Connect, and the app ships in a dozen
+            languages.</p>
         """.trimIndent()
     }
 
