@@ -49,6 +49,8 @@ val portfolio = portfolio {
         "who-owns-navigation-during-a-react-native-to-kotlin-multiplatform-migration-3ol2"
     val rn2kmpFrameworksArticleUrl = "https://dev.to/nathanfallet/" +
         "why-might-new-mobile-frameworks-solve-only-half-of-react-natives-problems-2eg9"
+    val rn2kmpCrashesArticleUrl = "https://dev.to/nathanfallet/" +
+        "our-react-native-app-ran-out-of-sentry-quota-then-we-looked-at-the-crashes-57c9"
 
     // MARK: - Products
 
@@ -106,6 +108,7 @@ val portfolio = portfolio {
         article(rn2kmpArticleUrl, "Read the migration story")
         article(rn2kmpNavigationArticleUrl, "Read about navigation during migration")
         article(rn2kmpFrameworksArticleUrl, "Read about alternatives to React Native")
+        article(rn2kmpCrashesArticleUrl, "Read about React Native crashes and dependencies")
         description = """
             <p>RN2KMP generates the bindings for calling Kotlin functions and rendering Compose
             Multiplatform components inside a React Native app. The existing React Native host
@@ -756,6 +759,15 @@ val portfolio = portfolio {
     // were silent, from the transcripts.
 
     // MARK: - Writing
+
+    writing(
+        id = "rn2kmp-react-native-crashes",
+        title = "Our React Native app ran out of Sentry quota. Then we looked at the crashes.",
+        url = rn2kmpCrashesArticleUrl,
+        publisher = "dev.to",
+        publishedAt = "2026-12-16",
+        about = listOf("rn2kmp"),
+    )
 
     writing(
         id = "rn2kmp-new-mobile-frameworks",
