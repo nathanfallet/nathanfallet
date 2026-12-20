@@ -51,6 +51,7 @@ val portfolio = portfolio {
         "why-might-new-mobile-frameworks-solve-only-half-of-react-natives-problems-2eg9"
     val rn2kmpCrashesArticleUrl = "https://dev.to/nathanfallet/" +
         "our-react-native-app-ran-out-of-sentry-quota-then-we-looked-at-the-crashes-57c9"
+    val rn2kmpAiArticleUrl = "https://dev.to/nathanfallet/why-ai-didnt-kill-multiplatform-frameworks-46he"
 
     // MARK: - Products
 
@@ -108,6 +109,7 @@ val portfolio = portfolio {
         article(rn2kmpArticleUrl, "Read the migration story")
         article(rn2kmpNavigationArticleUrl, "Read about navigation during migration")
         article(rn2kmpFrameworksArticleUrl, "Read about alternatives to React Native")
+        article(rn2kmpAiArticleUrl, "Read why shared code still matters with AI")
         article(rn2kmpCrashesArticleUrl, "Read about React Native crashes and dependencies")
         description = """
             <p>RN2KMP generates the bindings for calling Kotlin functions and rendering Compose
@@ -759,6 +761,15 @@ val portfolio = portfolio {
     // were silent, from the transcripts.
 
     // MARK: - Writing
+
+    writing(
+        id = "rn2kmp-ai-multiplatform",
+        title = "Why AI didn’t kill multiplatform frameworks",
+        url = rn2kmpAiArticleUrl,
+        publisher = "dev.to",
+        publishedAt = "2026-12-20",
+        about = listOf("rn2kmp"),
+    )
 
     writing(
         id = "rn2kmp-react-native-crashes",
