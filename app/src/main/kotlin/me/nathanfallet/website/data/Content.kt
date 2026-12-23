@@ -567,6 +567,17 @@ val portfolio = portfolio {
     )
     contribution("ktorio/ktor", "Ktor", "The Kotlin framework for connected applications.", 14495)
     contribution("ktorio/ktor-documentation", "Ktor documentation", "Documentation for the Ktor framework.", 538)
+    contribution(
+        "InsertKoinIO/koin", "Koin",
+        "Pragmatic dependency injection for Kotlin and Kotlin Multiplatform.", 10031,
+        note = """
+            <p>I reported and fixed a memory leak in the Ktor integration: the request scope was only
+            closed once the response was sent, so cancelled or failed calls kept their
+            <code>ApplicationCall</code> in the scope registry until the server ran out of memory.
+            The maintainer folded my fix and tests into his own change for 4.3.0, crediting me as
+            co-author, so it landed as a commit of his rather than a pull request of mine.</p>
+        """.trimIndent(),
+    )
     contribution("JetBrains/koog", "Koog", "JetBrains' JVM framework for building AI agents.", 4477)
     contribution("oshai/kotlin-logging", "kotlin-logging", "Lightweight multiplatform logging framework for Kotlin.", 3095)
     contribution("rabbitmq/rabbitmq-tutorials", "RabbitMQ tutorials", "Tutorials for using RabbitMQ in various ways.", 6889)
